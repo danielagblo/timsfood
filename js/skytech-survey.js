@@ -12,13 +12,13 @@
   var QUESTIONS = [
     "What is the user experience like?",
     "Did the site launch fast?",
-    "What should we improve?",
+    "What could we do better?",
     "What is your email address?"
   ];
   var NOTES = [
     "This helps us improve your experience on this site.",
     "This is about site speed. Yes if it opened quickly.",
-    "One thing is enough. You can leave this blank.",
+    "One suggestion is plenty. You can skip this.",
     "We only use it to reply. We do not share it."
   ];
   var EXPERIENCES = ["Easy to use", "Mostly fine", "Difficult"];
@@ -183,7 +183,7 @@
       if (step === 3) {
         var area = el("textarea", "st-field");
         area.maxLength = 1000;
-        area.placeholder = "For example, make the next step easier to find";
+        area.placeholder = "For example, make key details easier to find";
         area.value = improvement;
         area.addEventListener("input", function () { improvement = area.value; });
         body.appendChild(area);
