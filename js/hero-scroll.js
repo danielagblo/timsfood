@@ -25,7 +25,7 @@
       const dist = Math.abs(box.left + box.width / 2 - mid);
       const t = gsap.utils.clamp(0, 1, 1 - dist / reach);
       gsap.set(jar, {
-        scale: 0.78 + t * 0.42,
+        scale: 0.82 + t * 0.38,
         zIndex: Math.round(2 + t * 20)
       });
     });

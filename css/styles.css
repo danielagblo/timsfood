@@ -287,9 +287,9 @@ h1 em, h2 em { color: var(--orange); font-style: italic; }
   min-height: calc(100svh - 5.2rem);
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  justify-content: flex-end;
   overflow: visible !important;
-  padding: 2rem 0 0.6rem;
+  padding: 2.4rem 0 0.15rem;
   box-sizing: border-box;
 }
 .pin-spacer:has(.hero-pin) {
@@ -346,7 +346,7 @@ h1 em, h2 em { color: var(--orange); font-style: italic; }
 .hero-rail {
   width: 100%;
   overflow: visible;
-  padding: 2.2rem 0 0.2rem;
+  padding: 0 0 0.15rem;
 }
 .hero-hint {
   display: flex;
@@ -354,7 +354,7 @@ h1 em, h2 em { color: var(--orange); font-style: italic; }
   align-items: center;
   align-self: center;
   gap: 0.15rem;
-  margin: 0.35rem 0 1.5rem;
+  margin: 0.2rem 0 0.85rem;
   color: var(--green);
   opacity: 0.72;
   z-index: 6;
@@ -382,7 +382,7 @@ h1 em, h2 em { color: var(--orange); font-style: italic; }
   display: flex;
   align-items: flex-end;
   justify-content: flex-start;
-  gap: 1.6rem;
+  gap: 2.4rem;
   width: max-content;
   position: relative;
   overflow: visible;
@@ -398,7 +398,7 @@ h1 em, h2 em { color: var(--orange); font-style: italic; }
 }
 .hero-track img {
   width: auto;
-  height: min(58vh, 440px);
+  height: min(calc((100svh - 15rem) / 1.2), 1320px);
   object-fit: contain;
   object-position: center bottom;
   background: none;
@@ -1399,13 +1399,13 @@ body[data-page="about"] .footer { margin-top: 0; }
     height: 50svh;
     min-height: 50svh;
     max-height: 50svh;
-    justify-content: center;
-    padding: 1.25rem 0 0.45rem;
+    justify-content: flex-end;
+    padding: 0.55rem 0 0.15rem;
     overflow: hidden !important;
   }
-  .hero-rail { padding: 0.35rem 0 0; }
-  .hero-hint { margin: 0.3rem 0 0.35rem; }
-  .hero-track img { height: min(30svh, 170px); }
+  .hero-rail { padding: 0; }
+  .hero-hint { margin: 0.1rem 0 0.2rem; }
+  .hero-track img { height: min(36svh, 380px); }
   .hero-media { max-width: 360px; margin-inline: auto; width: 100%; }
   .about-cta-inner { flex-direction: column; align-items: flex-start; }
   .gallery-main { height: min(48vh, 380px); max-width: 360px; }
@@ -1506,8 +1506,8 @@ body[data-page="about"] .footer { margin-top: 0; }
   }
   .lede { font-size: 1rem; max-width: 100%; }
   .hero-actions { margin-top: 1.2rem; }
-  .hero-track { gap: 1rem; }
-  .hero-track img { height: min(28svh, 160px); }
+  .hero-track { gap: 1.4rem; }
+  .hero-track img { height: min(34svh, 340px); }
   .hero-stage {
     padding: 1.3rem 0.8rem 1rem;
   }
