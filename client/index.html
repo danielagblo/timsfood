@@ -9,7 +9,7 @@
   <link rel="icon" href="assets/logo.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body data-page="home">
@@ -50,6 +50,7 @@
   </header>
   <main id="main">
     <div class="hero-pin" data-hero-pin>
+      <p class="hero-mark">The collection</p>
       <div class="hero-rail" aria-hidden="true">
         <div class="hero-track">
           <span class="jar"><img src="assets/hausa-koko.png" alt=""></span>
@@ -70,14 +71,24 @@
       </a>
     </div>
     <div class="wrap">
+      <section class="home-intro" id="categories">
+        <p class="home-kicker">Tims NMC · Accra</p>
+        <div class="home-intro-row">
+          <h1>Milled in Accra.<br>Served at home.</h1>
+          <p>Porridge mixes, flour, koko and grits, sealed in TIMS NMC jars and delivered across Ghana.</p>
+        </div>
+      </section>
       <div class="hero-bar" aria-label="How we ship">
         <div><strong>Ghana</strong><span>Delivery nationwide</span></div>
         <div><strong>Sealed</strong><span>Factory jars</span></div>
         <div><strong>Accra</strong><span>Packed and dispatched</span></div>
       </div>
-      <section class="section" id="categories">
+      <section class="section">
         <div class="section-head">
-          <h2>Shop by category</h2>
+          <div>
+            <p class="home-kicker">Browse</p>
+            <h2>Shop by category</h2>
+          </div>
         </div>
         <div class="cats">
           <a class="cat" href="shop.html?variety=Porridge%20mixes">
@@ -104,8 +115,11 @@
       </section>
       <section class="section">
         <div class="section-head">
-          <h2>The range</h2>
-          <a class="text-link" href="shop.html">View all →</a>
+          <div>
+            <p class="home-kicker">Selection</p>
+            <h2>The range</h2>
+          </div>
+          <a class="text-link" href="shop.html">View all</a>
         </div>
         <div class="product-grid" id="home-grid"></div>
       </section>
